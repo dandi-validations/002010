@@ -23,7 +23,7 @@
     {
       "Name": "DANDI Validations: Code",
       "Description": "Orchestration of validation jobs on GitHub Actions.",
-      "Version": "v0.18.0+13931639046ef35a262900f564d60dc48ea0f0e8",
+      "Version": "v0.18.0+2a543dd520c2bf9a64f9884cd77bce2231977634",
       "CodeURL": "https://github.com/dandi-validations/dandi-validations"
     }
   ],
@@ -38,7 +38,7 @@
     "dandiset_version": "draft",
     "version": "d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1",
     "params": "859c878",
-    "source_digest": "ac38e53c346286e0e327b18422b431a8524672862fd8d00fa83174d90767910d",
+    "source_digest": "a500da2e11843ed47ff680c2a027b38e72befce021da7cd3115661f61831a43d",
     "validator_versions": {
       "dandi": "0.82.0",
       "dandischema": "0.14.0",
@@ -53,9 +53,9 @@
     "sourcedata": {
       "path": "sourcedata",
       "manifest": "sourcedata/assets.jsonld",
-      "manifest_url": "https://dandiarchive.s3.amazonaws.com/dandisets/002010/draft/assets.jsonld?versionId=gmbNnuxbR4wnP0r_ugp1uvGJmQtOPO6a",
+      "manifest_url": "https://dandiarchive.s3.amazonaws.com/dandisets/002010/draft/assets.jsonld?versionId=56HRvvjmiyE9uLInmtLVSqKNll3LuYV0",
       "dandiset_yaml": "sourcedata/002010/dandiset.yaml",
-      "dandiset_yaml_url": "https://dandiarchive.s3.amazonaws.com/dandisets/002010/draft/dandiset.yaml?versionId=HYsUtc4CmkRnGSsBwM_RJ4E8zKNg8XRV",
+      "dandiset_yaml_url": "https://dandiarchive.s3.amazonaws.com/dandisets/002010/draft/dandiset.yaml?versionId=4Kt7dZFUczQYEKynYd8s3rIia3Bx4ajm",
       "dataset": "sourcedata/002010"
     },
     "pipeline": "dandi+validate",
@@ -67,7 +67,7 @@
       "reference": "https://github.com/dandi/dandi-cli/pull/1956"
     },
     "codebase": "v0.18.0",
-    "codebase_version": "v0.18.0+13931639046ef35a262900f564d60dc48ea0f0e8",
-    "created_at": "2026-12-15T02:35:37+00:00"
+    "codebase_version": "v0.18.0+2a543dd520c2bf9a64f9884cd77bce2231977634",
+    "created_at": "2026-12-18T13:05:50+00:00"
   }
 }
